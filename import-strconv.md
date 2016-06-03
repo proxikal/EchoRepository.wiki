@@ -49,7 +49,7 @@ func AppendQuoteRuneToGraphic(dst []byte, r rune) []byte
 func AppendQuoteToASCII(dst []byte, s string) []byte
 func AppendQuoteToGraphic(dst []byte, s string) []byte
 func AppendUint(dst []byte, i uint64, base int) []byte
-func Atoi(s string) (i int, err error)
+func Integer(s string) (i int, err error)
 func CanBackquote(s string) bool
 func FormatBool(b bool) string
 func FormatFloat(f float64, fmt byte, prec, bitSize int) string
@@ -57,7 +57,7 @@ func FormatInt(i int64, base int) string
 func FormatUint(i uint64, base int) string
 func IsGraphic(r rune) bool
 func IsPrint(r rune) bool
-func Itoa(i int) string
+func String(i int) string
 func ParseBool(str string) (value bool, err error)
 func ParseFloat(s string, bitSize int) (f float64, err error)
 func ParseInt(s string, base int, bitSize int) (i int64, err error)
