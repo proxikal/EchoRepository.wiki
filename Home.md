@@ -7,7 +7,7 @@ Below will be a list of packages and what Gotools offers from these packages.
 If you use Gotools and would like to suggest a package for me to implement post an issue!  
   
 
-1. import strings
+1. [import strings](https://github.com/proxikal/Gotools/wiki/import-strings)
 2. import strconv
 3. import fmt
 4. import https://github.com/bwmarrin/discordgo
