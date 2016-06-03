@@ -64,7 +64,7 @@ import (
 )
 
 func main() {
-	text := "32"
+	mint := "32"
 	io, err := gto.Integer(mint)
 	if err == nil {
 		integer := io // displays 32 as integer
