@@ -8,7 +8,7 @@ If you use Gotools and would like to suggest a package for me to implement post 
   
 
 1. [import strings](https://github.com/proxikal/Gotools/wiki/import-strings)
-2. import strconv
-3. import fmt
+2. [import strconv](https://github.com/proxikal/Gotools/wiki/import-strconv)
+3. [import fmt](https://github.com/proxikal/Gotools/wiki/import-fmt)
 4. import https://github.com/bwmarrin/discordgo
 5. Special functions
