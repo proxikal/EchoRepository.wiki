@@ -1,14 +1,11 @@
-`Information`:  
-> What I'm trying to do is localize tons of imports into one module `Gotools`  
-He's also so much more, He's equipped with the tools to make A Discord Bot.  
-And also he has some functions to make your life easier as well! we'll call them `Special functions`  
-Below will be a list of packages and what Gotools offers from these packages.  
-*This is a new project and i'll be adding to it constantly. Keep checking back!*  
-If you use Gotools and would like to suggest a package for me to implement post an issue!  
+# Information
+> This is the Wiki about building a custom Package.  
+We will need to follow a few steps, and make sure you remember. Security!  
+You don't want to offer someone a module that has **{role:}** Where it's open to all.  
+Make sure you add a **{req}** or **{exc}** key to any moderation commands!  
   
-
-1. [import strings](https://github.com/proxikal/Gotools/wiki/import-strings)
-2. [import strconv](https://github.com/proxikal/Gotools/wiki/import-strconv)
-3. [import fmt](https://github.com/proxikal/Gotools/wiki/import-fmt)
-4. import https://github.com/bwmarrin/discordgo
-5. Special functions
+## Table of Contents.
+  
+1. [Package Structure](https://github.com/proxikal/Gotools/wiki/import-strings)
+2. [Secure Admin Commands](https://github.com/proxikal/Gotools/wiki/import-strconv)
+3. [Importing \ Using Your Package](https://github.com/proxikal/Gotools/wiki/import-fmt)
