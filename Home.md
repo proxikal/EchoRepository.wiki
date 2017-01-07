@@ -6,6 +6,6 @@ Make sure you add a **{req}** or **{exc}** key to any moderation commands!
   
 ## Table of Contents.
   
-1. [Package Structure](https://github.com/proxikal/Gotools/wiki/import-strings)
+1. [Package Structure](https://github.com/proxikal/EchoRepository/wiki/Package-Structure)
 2. [Secure Admin Commands](https://github.com/proxikal/Gotools/wiki/import-strconv)
 3. [Importing \ Using Your Package](https://github.com/proxikal/Gotools/wiki/import-fmt)
