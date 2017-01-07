@@ -58,3 +58,10 @@ call::RestrictCommand(265885246057218048, {joke}, {/user} This isn't the right c
   
 > When using local functions you don't import anything unless you're using  
 a function from an external package in your rule.
+  
+## Defining above function in your package
+> You can compact the code above so you can easily add it to your package.  
+As you can with all of our keys.  
+```php
+use | {0}{if(ischannel):{1}} (else) {{2}}
+```
